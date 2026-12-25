@@ -1,3 +1,43 @@
-# Updates for FFmpeg Uploader for TikTok
+<div dir="rtl">
 
-The app reads `latest.json` here to update itself. Not affiliated with TikTok.
+# برنامج رفع تيك توك بـ FFmpeg
+
+**[نزّل البرنامج من صفحة الإصدارات](https://github.com/DFKSA911/tiktok-uploader-updates/releases/latest)**
+
+## وش هو هالبرنامج؟
+
+برنامج للويندوز يجهّز لك الفيديو بـ FFmpeg ويعطيه لتيك توك على طول. تفتح البرنامج، تختار مقطعك من صفحة الرفع، وهو يضبطه بنفسه قبل لا ينرفع. ما يحتاج تنزّل المقطع مرة ثانية ولا تفتح أي برنامج ثاني.
+
+## وش يسوي لك؟
+
+- **يحافظ على مقطعك:** الطريقة الأساسية تنسخ الفيديو مثل ما هو، بدون إعادة ضغط من البرنامج.
+- **سريع وخفيف:** ما ياكل الرام، ويمشي حلو حتى على اللابتوبات الضعيفة.
+- **ثلاث طرق تختار منها:**
+  - **Quality.bat**: ينسخ المقطع بدون ضغط ويضاعف التوقيت.
+  - **Normal speed**: ينسخ المقطع بدون ضغط وبسرعته العادية.
+  - **Convert to 1080p**: يحوّله إلى 1080p بحجم أصغر.
+- **يضبط المقاس:** تقدر تخلي المقطع طولي 9:16 بخلفية مغبّشة أو سوداء.
+- **كل شي جاهز:** برنامج FFmpeg موجود داخله، ما يحتاج تركّب شي زيادة.
+
+## كيف تركّبه؟
+
+1. افتح [صفحة الإصدارات](https://github.com/DFKSA911/tiktok-uploader-updates/releases/latest) ونزّل ملف **TikTok-FFmpeg-Uploader.exe** من قسم **Assets**.
+2. افتح الملف. إذا طلعت لك رسالة "Windows protected your PC"، اضغط **More info** وبعدها **Run anyway**. تطلع لأن البرنامج ما عليه شهادة مدفوعة.
+3. انتظر شوي لين يفتح البرنامج، وبتلقى أيقونته على سطح المكتب.
+4. سجّل دخولك في تيك توك، واختر مقطعك، وانتظر لين تطلع لك **Sent to TikTok**.
+5. اكتب الوصف واضغط **Post**.
+
+## انتبه لهالنقاط
+
+- طريقة **Quality.bat** تخلي المقطع يطلع بنص السرعة. شيّك على المعاينة قبل لا تنشر، وإذا طلع بطيء اختر **Normal speed**.
+- تيك توك يضغط المقاطع من عنده بعد الرفع، فما نقدر نضمن لك إن الجودة تبقى 100%.
+- يشتغل على ويندوز 10 و11 (نسخة 64-bit).
+- البرنامج مستقل، وما له علاقة رسمية بشركة تيك توك.
+
+</div>
+
+---
+
+FFmpeg is included under the GPL (licence inside the app). Build N-119214-g30996b7195 from [BtbN/FFmpeg-Builds](https://github.com/BtbN/FFmpeg-Builds); source: [FFmpeg commit 30996b7195](https://github.com/FFmpeg/FFmpeg/commit/30996b7195).
+
+The app reads `latest.json` in this repository to update itself.
